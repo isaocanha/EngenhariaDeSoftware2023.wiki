@@ -10,6 +10,8 @@ Número do requisito | Descrição | Classificação | Dependências | Esforço 
 4 | Receber os produtos que deseja reciclar | Funcional | 0 | Baixo | Alta | Baixo
 5 | Calcular desconto com base no peso dos produtos a reciclar | Funcional | 1 | Baixo | Alta | Baixo
 6 | Gerar um resumo com todos os produtos a reciclar e o desconto total | Funcional | 2 | Baixo | Alta | Baixo
+7 | Interface com informações gerais sobre alguns produtos recicláveis como o tipo deles | Funcional | 1 | Baixo | Média | Baixo
+8 | Banco de dados com informações sobre os recicláveis | Funcional | 0 | Médio | Média | Baixo
 
 <!--EndFragment-->
 </body>
