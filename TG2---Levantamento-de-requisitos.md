@@ -1,0 +1,16 @@
+<html>
+<body>
+<!--StartFragment-->
+
+Número do requisito | Descrição | Classificação | Dependências | Esforço | Relevância | Risco
+-- | -- | -- | -- | -- | -- | --
+1 | Parceria com empresas de reciclagem | Não funcional | 0 | Médio | Alta | Médio
+2 | Conexão com mercados interessados | Não funcional | 1 | Médio | Alta | Médio
+3 | Interface com informações de parceria e mercados | Funcional | 2 | Baixo | Média | Baixo
+4 | Receber os produtos que deseja reciclar | Funcional | 0 | Baixo | Alta | Baixo
+5 | Calcular desconto com base no peso dos produtos a reciclar | Funcional | 1 | Baixo | Alta | Baixo
+6 | Gerar um resumo com todos os produtos a reciclar e o desconto total | Funcional | 2 | Baixo | Alta | Baixo
+
+<!--EndFragment-->
+</body>
+</html>
