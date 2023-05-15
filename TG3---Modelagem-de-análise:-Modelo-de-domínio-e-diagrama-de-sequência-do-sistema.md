@@ -1,7 +1,3 @@
-
-
-
-
 <html>
 <body>
 <!--StartFragment-->
@@ -29,6 +25,9 @@ Ações do Ator | Ações do Sistema
 -- | 6 O sistema realiza o cálculo e apresenta o possível valor de desconto e apresenta o botão para ir para tela com as informações das lojas parceiras.
 
 <!--EndFragment-->
+
+![image](https://github.com/isaocanha/EngenhariaDeSoftware2023/assets/79310856/a55cc3c9-d908-4a3d-8071-a5de460450ef)
+
 </body>
 </html>
 
