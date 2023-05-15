@@ -1,5 +1,8 @@
 <html>
 <body>
+
+![image](https://github.com/isaocanha/EngenhariaDeSoftware2023/assets/125360461/e4bec58b-0a20-434c-91fa-a9b4443c2a7a)
+
 <!--StartFragment-->
 
 Especificação de caso de uso | -
