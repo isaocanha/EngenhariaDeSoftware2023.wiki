@@ -26,7 +26,7 @@ Ações do Ator | Ações do Sistema
 
 <!--EndFragment-->
 
-![image](https://github.com/isaocanha/EngenhariaDeSoftware2023/assets/79310856/a55cc3c9-d908-4a3d-8071-a5de460450ef)
+![image](https://github.com/isaocanha/EngenhariaDeSoftware2023/assets/79310856/aecf2988-2187-49ca-9c5b-27537f276bf1)
 
 </body>
 </html>
